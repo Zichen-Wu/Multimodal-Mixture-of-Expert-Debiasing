@@ -1,0 +1,2 @@
+You are provided with a text: "%s" from a tweet. Is the text sarcastic?
+Answer the question using a single word or phrase.

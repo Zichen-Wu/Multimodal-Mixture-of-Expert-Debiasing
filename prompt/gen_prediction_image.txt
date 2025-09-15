@@ -1,0 +1,2 @@
+You are provided with an image from a tweet. Is the image sarcastic?
+Answer the question using a single word or phrase.

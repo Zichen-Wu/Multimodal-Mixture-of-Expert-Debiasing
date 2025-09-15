@@ -1,0 +1,8 @@
+You are provided with an image from a tweet with the associated text: "%s". Analyze the image and categorize its visual elements based on their semantic relevance:
+- Main Content Elements: Identify visual elements in the image that provide meaningful semantic clues, such as emotionally charged objects, facial expressions, or thematic components. These elements should align with or contradict the textual information.
+- Context Elements: Identify generic, non-essential visual details (e.g., background patterns, irrelevant objects) that do not contribute significant semantic value to the understanding of the text-image relationship.
+
+Output Format:
+- Main Content Elements: [List of visual elements]
+- Context Elements: [List of visual elements]
+- Analysis Process: Provide a brief explanation of how the main content elements were identified and their connection (or contradiction) with the text. Highlight how the context elements were separated based on their lack of semantic importance.

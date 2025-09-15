@@ -1,0 +1,2 @@
+from .clip_doubleimage import CLIPDoubleImageForClassificationModel
+from .clip_doubletext import CLIPDoubleTextForClassificationModel

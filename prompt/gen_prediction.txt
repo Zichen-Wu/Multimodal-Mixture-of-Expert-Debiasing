@@ -1,0 +1,2 @@
+You are provided with an image from a tweet with the associated text: "%s". Is the image-text pair sarcastic?
+Answer the question using a single word or phrase.

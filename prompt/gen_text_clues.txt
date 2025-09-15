@@ -1,0 +1,8 @@
+You are provided with an image from a tweet with the associated text: "%s". Identify and categorize the words in the text based on their relevance to the sentiment of the whole tweet:
+- Main Content Words: Extract words or phrases that provide meaningful semantic clues, such as emotional, thematic, or descriptive elements. Ensure these words align with the visual cues in the image.
+- Context Words: Extract words or phrases that are generic, stylistic, or non-essential (e.g., stop words, filler adjectives) and do not contribute significant semantic value to the understanding of the sentiment of tweet.
+
+Output Format:
+- Analysis Process: Provide a brief explanation of how the main content words were identified and their connection (or contradiction) with the image. Highlight how the context words were separated based on their lack of semantic importance.
+- Main Content Words: [List of words/phrases]
+- Context Words: [List of words/phrases]
